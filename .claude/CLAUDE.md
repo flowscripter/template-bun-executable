@@ -46,3 +46,7 @@ Functional tests use Python Behave + pexpect against the compiled executable -- 
 - `src/hello.ts` -- core logic; `hello()` logs greetings via `@flowscripter/template-bun-library` and `@flowscripter/template-bun-rust-library`
 - `tests/hello_test.ts` -- unit test for `hello()`
 - `functional_tests/` -- Python Behave + pexpect tests against the compiled binary
+
+## Coverage and Badges
+
+Coverage is reported and gated in-house by the org's shared `check` job (no Codecov). This repo sets no thresholds, so it uses the org default (80% total and patch); repos created from this template inherit that. Unit test line coverage is 100%. The version, coverage and license badges are SVGs the release workflow writes to the orphan `badges` branch; the build badge is GitHub's own workflow badge.
