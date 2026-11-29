@@ -1,9 +1,9 @@
 # template-bun-executable
 
-[![version](https://img.shields.io/github/v/release/flowscripter/template-bun-executable?sort=semver)](https://github.com/flowscripter/template-bun-executable/releases)
-[![build](https://img.shields.io/github/actions/workflow/status/flowscripter/template-bun-executable/release-bun-executable.yml)](https://github.com/flowscripter/template-bun-executable/actions/workflows/release-bun-executable.yml)
-[![coverage](https://codecov.io/gh/flowscripter/template-bun-executable/graph/badge.svg?token=dxU2NQB2DM)](https://codecov.io/gh/flowscripter/template-bun-executable)
-[![license: MIT](https://img.shields.io/github/license/flowscripter/template-bun-executable)](https://github.com/flowscripter/template-bun-executable/blob/main/LICENSE)
+[![version](https://raw.githubusercontent.com/flowscripter/template-bun-executable/badges/version.svg)](https://github.com/flowscripter/template-bun-executable/releases)
+[![build](https://github.com/flowscripter/template-bun-executable/actions/workflows/release-bun-executable.yml/badge.svg?branch=main)](https://github.com/flowscripter/template-bun-executable/actions/workflows/release-bun-executable.yml)
+[![coverage](https://raw.githubusercontent.com/flowscripter/template-bun-executable/badges/coverage.svg)](https://github.com/flowscripter/template-bun-executable/actions/workflows/release-bun-executable.yml?query=branch%3Amain)
+[![license](https://raw.githubusercontent.com/flowscripter/template-bun-executable/badges/license.svg)](https://github.com/flowscripter/template-bun-executable/blob/main/LICENSE)
 
 > Project template for a cross-platform Bun executable with ffi native library
 > and Bun library dependencies
