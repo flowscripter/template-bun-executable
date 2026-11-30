@@ -5,8 +5,8 @@
     "": {
       "name": "@flowscripter/template-bun-executable",
       "dependencies": {
-        "@flowscripter/template-bun-library": "1.3.30",
-        "@flowscripter/template-bun-rust-library": "1.2.52",
+        "@flowscripter/template-bun-library": "1.3.33",
+        "@flowscripter/template-bun-rust-library": "1.2.54",
       },
       "devDependencies": {
         "@types/bun": "^1.4.5",
@@ -19,9 +19,9 @@
     },
   },
   "packages": {
-    "@flowscripter/template-bun-library": ["@flowscripter/template-bun-library@1.3.30", "", { "peerDependencies": { "typescript": "^7.0.2" } }, "sha512-JDNEZJbObIgvAA8huZaz+C2/57n7rBsLj9fK+6VVSdPu9ExsycGjNTWiYQVZ4L1pTxqrnJVx2PYBN5+3CytJpQ=="],
+    "@flowscripter/template-bun-library": ["@flowscripter/template-bun-library@1.3.33", "", { "peerDependencies": { "typescript": "^7.0.2" } }, "sha512-scDsMtYTMuWJozqd+eKvOeUGzTHxnKI0js6lkR94N4Yjcpo1rxKvj/iVYwhjKo/mfAnTqwcC/SceGNLek6wflw=="],
 
-    "@flowscripter/template-bun-rust-library": ["@flowscripter/template-bun-rust-library@1.2.52", "", { "peerDependencies": { "typescript": "^7.0.2" } }, "sha512-EbYxdpKcytlDzTEBDqQp5OxadjFZRVaFPx0w9RUUuijzhPJPhBSZJZjCOlySKKggJ+uYof5Y8XErngw6PBSMzA=="],
+    "@flowscripter/template-bun-rust-library": ["@flowscripter/template-bun-rust-library@1.2.54", "", { "peerDependencies": { "typescript": "^7.0.2" } }, "sha512-nJ97lS0jk/GtbuDCKT5Or3gGfDXxlGQvXanmehwKl41CCcyFgRhTnbhnrlkrju/eZ2s+wJoFmhnVc9MJny8vLw=="],
 
     "@oxfmt/binding-android-arm-eabi": ["@oxfmt/binding-android-arm-eabi@0.80.0", "", { "os": "android", "cpu": "arm" }, "sha512-IKgbKL684l/0zb1yAIr7YkqmUsZmO6O02ELkb+78SLFsDJAJxCtPtLypHGUGNpeOrsdIHXIZMxYGo/9QYSHuhg=="],
 
