@@ -1,8 +1,8 @@
 # template-bun-executable
 
 [![version](https://raw.githubusercontent.com/flowscripter/template-bun-executable/badges/version.svg)](https://github.com/flowscripter/template-bun-executable/releases)
-[![build](https://github.com/flowscripter/template-bun-executable/actions/workflows/release-bun-executable.yml/badge.svg?branch=main)](https://github.com/flowscripter/template-bun-executable/actions/workflows/release-bun-executable.yml)
-[![coverage](https://raw.githubusercontent.com/flowscripter/template-bun-executable/badges/coverage.svg)](https://github.com/flowscripter/template-bun-executable/actions/workflows/release-bun-executable.yml?query=branch%3Amain)
+[![build](https://github.com/flowscripter/template-bun-executable/actions/workflows/release-bun-executable.yml/badge.svg?branch=main)](https://github.com/flowscripter/template-bun-executable/actions/workflows/release-bun-executable.yml?query=branch%3Amain+is%3Asuccess)
+[![coverage](https://raw.githubusercontent.com/flowscripter/template-bun-executable/badges/coverage.svg)](https://github.com/flowscripter/template-bun-executable/blob/badges/coverage.md)
 [![license](https://raw.githubusercontent.com/flowscripter/template-bun-executable/badges/license.svg)](https://github.com/flowscripter/template-bun-executable/blob/main/LICENSE)
 
 > Project template for a cross-platform Bun executable with ffi native library
