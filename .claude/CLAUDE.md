@@ -30,9 +30,14 @@ bun run index.ts
 # Test (Bun built-in runner)
 bun test
 
-# Lint and format
-bunx oxfmt
-bunx oxlint index.ts src/ tests/
+# Format (auto-fixes in place; needs Bun 1.4.6 or newer)
+bun fmt
+
+# Format check
+bun fmt --check
+
+# Lint (warnings fail the check)
+bun lint --max-warnings=0 index.ts src/ tests/
 
 # Compile to standalone executable
 bun build index.ts --compile --outfile /tmp/template-bun-executable
