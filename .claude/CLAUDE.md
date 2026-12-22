@@ -30,7 +30,7 @@ bun run index.ts
 # Test (Bun built-in runner)
 bun test
 
-# Format (auto-fixes in place; needs Bun 1.4.6 or newer)
+# Format (auto-fixes in place)
 bun fmt
 
 # Format check
