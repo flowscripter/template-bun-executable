@@ -51,6 +51,8 @@ Refer to [functional_tests/README.md](functional_tests/README.md)
 
 ## Development
 
+Requires Bun 1.4.6 or newer (`bun fmt` and `bun lint` are built in).
+
 Install dependencies:
 
 `bun install`

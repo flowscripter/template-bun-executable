@@ -20,6 +20,8 @@ Has `"types": ["bun", "node"]` under `compilerOptions`.
 
 ## Commands
 
+Requires Bun 1.4.6 or newer (`bun fmt` and `bun lint` are built in).
+
 ```bash
 # Install
 bun install
